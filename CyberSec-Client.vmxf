@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<VMId type="string">52 7f 77 99 f7 94 f2 50-fd 93 55 3f 3a c6 c6 3e</VMId>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<vmxPathName type="string">CyberSec-Client.vmx</vmxPathName></VM></Foundry>
